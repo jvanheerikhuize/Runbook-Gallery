@@ -8,6 +8,7 @@ from app.models import Runbook
 from app.schemas import RunbookCreate, RunbookUpdate, RunbookResponse, RunbookExecutionRequest, RunbookExecutionResponse
 from app.services import runbook_service
 from app.config import settings
+from app.database import get_db
 
 router = APIRouter()
 
@@ -64,9 +65,3 @@ async def execute_runbook(runbook_name: str, request: RunbookExecutionRequest, s
     """Execute a runbook"""
     result = runbook_service.execute_runbook(session, runbook_name, request.inputs)
     return result
-
-
-def get_db():
-    """Get database session"""
-    from app.database import get_db
-    return get_db()
