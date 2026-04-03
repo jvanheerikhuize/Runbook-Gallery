@@ -1,0 +1,29 @@
+name: deploy-production
+description: Deploy application to production environment
+version: 1.0.0
+author: ops-team
+created_at: 2024-01-01T00:00:00Z
+updated_at: 2024-01-01T00:00:00Z
+tags:
+  - deployment
+  - production
+  - infrastructure
+inputs:
+  - name: environment
+    required: true
+    default: production
+  - name: version
+    required: true
+outputs:
+  - name: deployment_status
+    type: string
+dependencies:
+  - validate-config
+  - backup-database
+environment:
+  - NODE_ENV=production
+  - LOG_LEVEL=info
+timeout: 300
+retry_policy:
+  max_attempts: 3
+  backoff: exponential
