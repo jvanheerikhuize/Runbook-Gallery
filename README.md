@@ -131,3 +131,9 @@ MIT — Use freely, modify as needed.
 ---
 
 **To get started:** Clone the repo, run `make up`, then POST your first runbook to `/runbooks` and execute it.
+
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for first concrete runbook implementation, scheduling, and audit workflow.
+
+---
