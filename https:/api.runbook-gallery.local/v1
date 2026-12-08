@@ -1,3 +1,0 @@
-
-## Authentication
-All API requests require an OAuth2 token in the Authorization header:
