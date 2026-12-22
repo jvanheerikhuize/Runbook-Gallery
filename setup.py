@@ -44,7 +44,7 @@ setup(
             "flake8==6.1.0",
             "black==23.12.1",
             "mkdocs==1.5.3",
-            "mkdocs-material==9.5.16",
+            "mkdocs-material==9.7.7",
         ],
     },
     entry_points={
