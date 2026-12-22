@@ -42,7 +42,7 @@ setup(
             "pytest==7.4.3",
             "pytest-cov==4.1.0",
             "flake8==6.1.0",
-            "black==23.12.1",
+            "black==26.10.1",
             "mkdocs==1.5.3",
             "mkdocs-material==9.5.16",
         ],
