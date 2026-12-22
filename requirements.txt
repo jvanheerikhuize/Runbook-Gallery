@@ -9,7 +9,6 @@ sqlalchemy==2.0.23
 psycopg2-binary==2.9.9
 
 # Authentication
-python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 
 # Validation
@@ -17,13 +16,13 @@ pydantic==2.5.3
 pydantic-settings==2.1.0
 
 # Testing
-pytest==7.4.3
+pytest==9.0.3
 pytest-cov==4.1.0
 
 # Linting
 flake8==6.1.0
-black==23.12.1
+black==26.10.1
 
 # Documentation
-mkdocs==1.5.3
-mkdocs-material==9.5.16
+mkdocs==1.6.1
+mkdocs-material==9.7.7

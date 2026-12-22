@@ -34,17 +34,16 @@ setup(
         "psycopg2-binary==2.9.9",
         "pydantic==2.5.3",
         "pydantic-settings==2.1.0",
-        "python-jose[cryptography]==3.3.0",
         "passlib[bcrypt]==1.7.4",
     ],
     extras_require={
         "dev": [
-            "pytest==7.4.3",
+            "pytest==9.0.3",
             "pytest-cov==4.1.0",
             "flake8==6.1.0",
-            "black==23.12.1",
-            "mkdocs==1.5.3",
-            "mkdocs-material==9.5.16",
+            "black==26.10.1",
+            "mkdocs==1.6.1",
+            "mkdocs-material==9.7.7",
         ],
     },
     entry_points={
